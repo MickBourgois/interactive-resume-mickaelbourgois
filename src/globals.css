@@ -64,6 +64,21 @@ body {
     color-scheme: light;
   }
 
+  .resume-document {
+    --resume-bg-card: #ffffff;
+    --resume-text: #17212b;
+    --resume-text-secondary: #3c4650;
+    --resume-primary: #164c70;
+    --resume-primary-light: #2f6387;
+    --resume-sidebar-from: #f3f6f8;
+    --resume-sidebar-to: #e9f1f6;
+  }
+
+  .resume-document[style],
+  .resume-document [style*="opacity"] {
+    opacity: 1 !important;
+  }
+
   /* Disable 3D flip so the photo face is visible */
   [style*="perspective"] {
     perspective: none !important;

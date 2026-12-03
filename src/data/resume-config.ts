@@ -7,20 +7,20 @@ export const resumeConfig: ResumeConfig = {
     photo: '/images/photo.jpg',
     photoBackEmoji: '🚀',
     title: {
-      fr: 'AI Product Builder',
-      en: 'AI Product Builder',
+      fr: 'AI Product Engineer',
+      en: 'AI Product Engineer',
     },
     subtitle: {
-      fr: 'NoCode, LowCode & Code — MVP, SaaS, Automatisations métier',
-      en: 'NoCode, LowCode & Code — MVP, SaaS, Business Automation',
+      fr: 'Applications métier, SaaS et développement agentique',
+      en: 'Business applications, SaaS and agent-assisted development',
     },
     location: 'Lille, France',
   },
 
   // ===== SEO =====
   seo: {
-    title: 'Mickael Bourgois — AI Product Builder',
-    description: 'Je construis des produits digitaux en 10x moins de temps. NoCode (Bubble) ou Code assisté par IA (React/Next.js). 20+ projets livrés, fondateur de 2 SaaS en production.',
+    title: 'Mickael Bourgois | AI Product Engineer',
+    description: 'Ingénieur généraliste et AI Product Engineer, je développe et reprends des applications métier et des SaaS, du cadrage à la mise en production.',
   },
 
   // ===== LANGUAGES =====
@@ -102,9 +102,9 @@ export const resumeConfig: ResumeConfig = {
       title: { fr: 'Certifications', en: 'Certifications' },
       type: 'text',
       items: [
-        { name: 'Make Partners Level 4 — Advanced' },
-        { name: 'Ottho — Bubble Niveau 2' },
-        { name: 'The World of AI — Growth & IA' },
+        { name: 'Make Partners Level 4 · Advanced' },
+        { name: 'Ottho · Bubble Niveau 2' },
+        { name: 'The World of AI · Growth & IA' },
       ],
     },
   ],
@@ -115,14 +115,14 @@ export const resumeConfig: ResumeConfig = {
       id: 'freelance',
       company: { fr: 'Indépendant', en: 'Freelance' },
       role: {
-        fr: 'AI Product Builder',
-        en: 'AI Product Builder',
+        fr: 'AI Product Engineer',
+        en: 'AI Product Engineer',
       },
       type: { fr: 'Freelance', en: 'Freelance' },
       period: { fr: 'Jan. 2023 - Présent', en: 'Jan. 2023 - Present' },
       description: {
-        fr: 'Je construis des produits digitaux en 10x moins de temps. NoCode (Bubble) ou Code + IA (React/Next.js). 20+ projets livrés, 16 notés 5/5 sur Malt. Fondateur de 2 SaaS en production.',
-        en: 'I build digital products 10x faster. NoCode (Bubble) or AI-assisted Code (React/Next.js). 20+ projects delivered, 16 rated 5/5 on Malt. Founder of 2 SaaS in production.',
+        fr: 'Applications métier, SaaS et agents IA, du cadrage à la mise en production. Fondateur de Scrybecast, un SaaS audio que je maintiens en production.',
+        en: 'Business applications, SaaS and AI agents, from scoping to production. Founder of Scrybecast, an audio SaaS that I maintain in production.',
       },
       techs: ['Bubble', 'React', 'Next.js', 'Supabase', 'Make', 'n8n', 'Claude Code', 'Stripe', 'OpenAI'],
       isHighlighted: true,
@@ -133,20 +133,20 @@ export const resumeConfig: ResumeConfig = {
         },
         tasks: {
           fr: [
-            'MVP & apps web — de l\'idée au produit fonctionnel en 6 à 8 semaines (20+ projets livrés)',
-            'SaaS scalables — React + TypeScript + Next.js, Supabase, Stripe pour le billing',
-            'Fondateur de 2 SaaS en production — je challenge l\'approche business autant que le produit',
-            'Automatisations & Ops — Make (certifié Partner), n8n, Airtable. Résultat : 10h/semaine économisées pour une équipe ops',
-            'Cadrage des besoins avec fondateurs/dirigeants — traduction business → specs techniques',
-            'Enseignement NoCode pour 2 écoles (niveau MBA) — 60+ étudiants formés',
+            'MVP & apps web · de l\'idée au produit fonctionnel en 6 à 8 semaines (20+ projets livrés)',
+            'SaaS scalables · React + TypeScript + Next.js, Supabase, Stripe pour le billing',
+            'Fondateur de 2 SaaS en production · je challenge l\'approche business autant que le produit',
+            'Automatisations & Ops · Make (certifié Partner), n8n, Airtable. Résultat : 10h/semaine économisées pour une équipe ops',
+            'Cadrage des besoins avec fondateurs/dirigeants · traduction business → specs techniques',
+            'Enseignement NoCode pour 2 écoles (niveau MBA) · 60+ étudiants formés',
           ],
           en: [
-            'MVPs & web apps — from idea to working product in 6 to 8 weeks (20+ projects delivered)',
-            'Scalable SaaS — React + TypeScript + Next.js, Supabase, Stripe for billing',
-            'Founder of 2 SaaS in production — I challenge the business approach as much as the product',
-            'Automations & Ops — Make (certified Partner), n8n, Airtable. Result: 10h/week saved for an ops team',
-            'Requirements scoping with founders/executives — business → technical spec translation',
-            'NoCode teaching at 2 schools (MBA level) — 60+ students trained',
+            'MVPs & web apps · from idea to working product in 6 to 8 weeks (20+ projects delivered)',
+            'Scalable SaaS · React + TypeScript + Next.js, Supabase, Stripe for billing',
+            'Founder of 2 SaaS in production · I challenge the business approach as much as the product',
+            'Automations & Ops · Make (certified Partner), n8n, Airtable. Result: 10h/week saved for an ops team',
+            'Requirements scoping with founders/executives · business → technical spec translation',
+            'NoCode teaching at 2 schools (MBA level) · 60+ students trained',
           ],
         },
         env: {
@@ -162,7 +162,7 @@ export const resumeConfig: ResumeConfig = {
         fr: 'Sales Account Manager & Consultant Industrie 4.0',
         en: 'Sales Account Manager & Industry 4.0 Consultant',
       },
-      type: { fr: 'CDI — SaaS B2B', en: 'Permanent — B2B SaaS' },
+      type: { fr: 'CDI · SaaS B2B', en: 'Permanent · B2B SaaS' },
       period: { fr: 'Juil. 2018 - Jan. 2023', en: 'Jul. 2018 - Jan. 2023' },
       description: {
         fr: 'Vente complexe d\'un SaaS de digitalisation industrielle. Double casquette : closer des deals multi-interlocuteurs ET déployer la solution sur le terrain.',
@@ -176,16 +176,16 @@ export const resumeConfig: ResumeConfig = {
         },
         tasks: {
           fr: [
-            'Vente complexe auprès de grands comptes industriels — cycles de 3 à 12 mois, négociations multi-interlocuteurs',
+            'Vente complexe auprès de grands comptes industriels · cycles de 3 à 12 mois, négociations multi-interlocuteurs',
             'Diagnostic des problèmes terrain et traduction en cas d\'usage du produit',
-            'Déploiement de projets pilotes — de l\'installation à l\'adoption par les opérateurs',
+            'Déploiement de projets pilotes · de l\'installation à l\'adoption par les opérateurs',
             'Accompagnement du changement auprès d\'équipes non-tech (production, maintenance)',
             'Salons industriels : Global Industrie, VivaTech, BE4.0, CFIA',
           ],
           en: [
-            'Complex sales to major industrial accounts — 3 to 12-month cycles, multi-stakeholder negotiations',
+            'Complex sales to major industrial accounts · 3 to 12-month cycles, multi-stakeholder negotiations',
             'Field problem diagnosis and translation into product use cases',
-            'Pilot project deployment — from setup to operator adoption',
+            'Pilot project deployment · from setup to operator adoption',
             'Change management with non-tech teams (production, maintenance)',
             'Industrial trade shows: Global Industrie, VivaTech, BE4.0, CFIA',
           ],
@@ -209,21 +209,21 @@ export const resumeConfig: ResumeConfig = {
       techs: [],
       details: {
         context: {
-          fr: 'Projet de Fin d\'Études (8 mois) — première expérience de la jonction client/technique : comprendre le besoin industriel, chiffrer, piloter la réalisation.',
-          en: 'Final year project (8 months) — first experience bridging client and technical worlds: understanding industrial needs, quoting, managing delivery.',
+          fr: 'Projet de Fin d\'Études (8 mois) · première expérience de la jonction client/technique : comprendre le besoin industriel, chiffrer, piloter la réalisation.',
+          en: 'Final year project (8 months) · first experience bridging client and technical worlds: understanding industrial needs, quoting, managing delivery.',
         },
         tasks: {
           fr: [
-            'Développement du portefeuille clients — prospection et fidélisation',
+            'Développement du portefeuille clients · prospection et fidélisation',
             'Rédaction de Cahiers Des Charges et offres techniques/financières',
-            'Pilotage de projets (GANTT) — respect Qualité, Coûts, Délais',
+            'Pilotage de projets (GANTT) · respect Qualité, Coûts, Délais',
             'Recrutement et management de Dessinateurs Projeteurs',
             'Interface entre clients, intervenants internes et fournisseurs',
           ],
           en: [
-            'Client portfolio development — prospection and retention',
+            'Client portfolio development · prospection and retention',
             'Technical specification and proposal writing',
-            'Project management (GANTT) — Quality, Cost, Deadline compliance',
+            'Project management (GANTT) · Quality, Cost, Deadline compliance',
             'Recruitment and management of Design Engineers',
             'Interface between clients, internal teams and suppliers',
           ],
@@ -269,7 +269,7 @@ export const resumeConfig: ResumeConfig = {
       period: '2016 - 2018',
     },
     {
-      school: { fr: 'ULCO — Université du Littoral Côte d\'Opale', en: 'ULCO — Université du Littoral Côte d\'Opale' },
+      school: { fr: 'ULCO · Université du Littoral Côte d\'Opale', en: 'ULCO · Université du Littoral Côte d\'Opale' },
       degree: { fr: 'Licence Génie des Systèmes Industriels', en: 'Bachelor in Industrial Systems Engineering' },
       specialty: { fr: 'Informatique Industrielle', en: 'Industrial Computing' },
       period: '2005 - 2006',
