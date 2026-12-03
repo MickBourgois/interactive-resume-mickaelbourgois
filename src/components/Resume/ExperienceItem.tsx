@@ -73,7 +73,7 @@ export function ExperienceItem({
       >
         <div
           className={cn(
-            'flex items-start gap-4 py-3 rounded-lg px-3 -mx-3 transition-all duration-300',
+            'flex items-start gap-4 py-3 print:py-1 rounded-lg px-3 -mx-3 transition-all duration-300',
             isHighlighted
               ? 'border-2 border-resume-primary/30 bg-resume-primary/5 hover:border-resume-primary/50 hover:shadow-md'
               : 'hover:bg-resume-primary/5'
@@ -87,7 +87,7 @@ export function ExperienceItem({
             {details && (
               <motion.div
                 animate={{ rotate: expanded ? 180 : 0 }}
-                className="absolute top-0 right-0"
+                className="absolute top-0 right-0 print:hidden"
               >
                 <ChevronDownIcon className="w-4 h-4 text-resume-primary" />
               </motion.div>
@@ -101,7 +101,7 @@ export function ExperienceItem({
               )}
             </div>
             <p className="text-xs text-resume-text-secondary mt-0.5">{role}</p>
-            <p className="text-xs text-resume-text-secondary/80 mt-1 line-clamp-2">{description}</p>
+            <p className="text-xs text-resume-text-secondary/80 mt-1 line-clamp-2 print:line-clamp-none">{description}</p>
 
             <div className="flex flex-wrap gap-1.5 mt-2">
               {techs.map((tech) => (

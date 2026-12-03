@@ -23,10 +23,10 @@ export function MainContent() {
   }
 
   return (
-    <div className="md:w-[62%] p-8">
+    <div className="md:w-[62%] p-8 print:w-[62%] print:p-5">
       {/* Header */}
-      <div className="text-center mb-8">
-        <h1 className="text-3xl md:text-4xl font-bold tracking-[0.15em] text-resume-text">
+      <div className="text-center mb-8 print:mb-5">
+        <h1 className="text-3xl md:text-4xl font-bold tracking-[0.15em] text-resume-text print:text-2xl">
           {personal.name.toUpperCase()}
         </h1>
         <p className="text-base text-resume-text-secondary tracking-widest mt-2">
@@ -39,10 +39,10 @@ export function MainContent() {
 
       {/* Experiences */}
       <div className="relative">
-        <h2 className="text-sm font-bold tracking-widest text-resume-text mb-6 pb-2 border-b border-resume-primary/20">
+        <h2 className="text-sm font-bold tracking-widest text-resume-text mb-6 pb-2 print:mb-3 border-b border-resume-primary/20">
           {resolve(labels.sections.experience)}
         </h2>
-        <div className="space-y-2">
+        <div className="space-y-2 print:space-y-1">
           {experiences.map((exp) => (
             <ExperienceItem
               key={exp.id}
@@ -81,7 +81,7 @@ export function MainContent() {
 
       {/* Projects */}
       {projects && projects.length > 0 && labels.sections.projects && (
-        <div className="mt-8">
+        <div className="mt-8 print:mt-4">
           <h2 className="text-sm font-bold tracking-widest text-resume-text mb-4 pb-2 border-b border-resume-primary/20">
             {resolve(labels.sections.projects)}
           </h2>
@@ -101,11 +101,11 @@ export function MainContent() {
       )}
 
       {/* Education */}
-      <div className="mt-8">
+      <div className="mt-8 print:mt-4">
         <h2 className="text-sm font-bold tracking-widest text-resume-text mb-4 pb-2 border-b border-resume-primary/20">
           {resolve(labels.sections.education)}
         </h2>
-        <div className="space-y-4">
+        <div className="space-y-4 print:space-y-2">
           {education.map((edu, i) => (
             <EducationItem
               key={`${resolve(edu.school)}-${resolve(edu.degree)}-${edu.period ?? i}`}

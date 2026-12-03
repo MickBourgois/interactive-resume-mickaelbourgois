@@ -48,7 +48,7 @@ function SidebarPhoto({ photo, name, emoji }: { photo: string; name: string; emo
         style={{ transformStyle: 'preserve-3d' }}
         role="button"
         tabIndex={0}
-        aria-label={`Photo of ${name} — click to flip`}
+        aria-label={`Photo of ${name} · click to flip`}
       >
         <div
           className="absolute inset-0 rounded-full overflow-hidden border-4 border-resume-bg/30 shadow-lg"
@@ -78,7 +78,7 @@ export function Sidebar() {
   const { personal, contact, skills, hobbies, labels } = resumeConfig
 
   return (
-    <div className="md:w-[38%] bg-gradient-to-b from-resume-sidebar-from to-resume-sidebar-to p-8">
+    <div className="md:w-[38%] print:w-[38%] bg-gradient-to-b from-resume-sidebar-from to-resume-sidebar-to p-8 print:p-5">
       {/* Photo */}
       {personal.photo && (
         <SidebarPhoto

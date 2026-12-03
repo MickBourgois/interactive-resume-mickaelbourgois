@@ -25,7 +25,7 @@ export function Resume() {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="bg-resume-bg-card rounded-lg shadow-2xl overflow-hidden dark:border dark:border-resume-primary/10 print:shadow-none print:rounded-none print:border-none"
+        className="resume-document bg-resume-bg-card rounded-lg shadow-2xl overflow-hidden dark:border dark:border-resume-primary/10 print:shadow-none print:rounded-none print:border-none"
       >
         <div className="flex flex-col-reverse md:flex-row print:flex-row">
           <Sidebar />
